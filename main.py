@@ -6,7 +6,7 @@ rules = [
     (r'(.*)how are you(.*)', ['I am doing well, thank you!', 'I\'m great, thanks for asking!']),
     (r'(.*)your name(.*)', ['I am an NLP chatbot.', 'You can call me ChatBot.']),
     (r'(.*)exit(.*)', ['Goodbye!', 'Bye!', 'Take care!']),
-] 
+]
 # Create a chatbot instance
 chatbot = Chat(rules, reflections)
 # Start chatting with the bot
